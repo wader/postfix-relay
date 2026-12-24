@@ -1,4 +1,4 @@
-FROM debian:trixie-20261123-slim
+FROM debian:trixie-20261218-slim
 LABEL org.opencontainers.image.authors="Mattias Wadman <mattias.wadman@gmail.com>"
 
 # postsrsd is optional and only installed where Debian builds it: it is missing
